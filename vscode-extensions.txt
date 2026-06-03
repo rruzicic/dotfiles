@@ -1,0 +1,5 @@
+opentofu.vscode-opentofu
+hashicorp.terraform
+ms-kubernetes-tools.vscode-kubernetes-tools
+redhat.vscode-xml
+redhat.vscode-yaml

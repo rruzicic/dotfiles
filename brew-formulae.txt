@@ -1,0 +1,14 @@
+curl
+yq
+jq
+wget
+bat
+tlrc
+go
+docker
+kubernetes-cli
+kube-ps1
+helm
+kubectx
+fzf
+derailed/k9s/k9s
